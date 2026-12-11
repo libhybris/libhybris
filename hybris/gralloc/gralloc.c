@@ -34,6 +34,10 @@
 #else
 #include <hybris/gralloc/gralloc.h>
 #include <hybris/ui/ui.h>
+
+/* Android < 8 cutils/native_handle.h does not declare native_handle_clone();
+ * without a prototype C assumes it returns int and truncates the 64-bit pointer. */
+native_handle_t *native_handle_clone(const native_handle_t *handle);
 #include <hybris/common/binding.h>
 #endif
 
