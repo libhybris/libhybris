@@ -101,4 +101,5 @@ libhybris_common_la_LDFLAGS = \
 	-lc \
 	-lstdc++ \
 	-lpthread \
+	-Wl,-z,nodelete \
 	-version-info "$(LT_CURRENT)":"$(LT_REVISION)":"$(LT_AGE)"
